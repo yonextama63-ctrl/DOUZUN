@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DOUZUN ESPORTS</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#0d0d0d;
+  color:white;
+}
+
+header{
+  background:linear-gradient(90deg,#ff0000,#990000);
+  text-align:center;
+  padding:50px 20px;
+}
+
+.logo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid white;
+}
+
+header h1{
+  margin-top:15px;
+  font-size:40px;
+}
+
+header p{
+  margin-top:10px;
+  color:#ddd;
+}
+
+nav{
+  background:#151515;
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+}
+
+section{
+  padding:50px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.judul{
+  color:#ff2b2b;
+  margin-bottom:20px;
+  font-size:32px;
+}
+
+.card-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#1b1b1b;
+  border-radius:15px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card h3{
+  padding:15px;
+}
+
+.card p{
+  padding:0 15px 20px;
+  color:#ccc;
+}
+
+.galeri{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.galeri img{
+  width:100%;
+  border-radius:15px;
+}
+
+footer{
+  background:#111;
+  text-align:center;
+  padding:30px;
+  margin-top:50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" class="logo">
+  <h1>DOUZUN ESPORTS</h1>
+  <p>One Team • One Dream • One Champion</p>
+</header>
+
+<nav>
+  <a href="#tentang">Tentang</a>
+  <a href="#divisi">Divisi</a>
+  <a href="#pemain">Pemain</a>
+  <a href="#prestasi">Prestasi</a>
+</nav>
+
+<section id="tentang">
+  <h2 class="judul">Tentang Tim</h2>
+  <p>
+    Tim ini didirikan untuk menjadi wadah para pemain berbakat dan
+    berkompetisi di berbagai turnamen esports. Kami menjunjung tinggi
+    kekompakan, sportivitas, dan semangat juara.
+  </p>
+</section>
+
+<section id="divisi">
+  <h2 class="judul">Divisi Game</h2>
+
+  <div class="card-container">
+    <div class="card">
+      <img src="efootball.jpg">
+      <h3>eFootball Mobile</h3>
+      <p>Divisi utama yang mengikuti berbagai turnamen.</p>
+    </div>
+
+    <div class="card">
+      <img src="emel.jpg">
+      <h3>Mobile Legends</h3>
+      <p>Tim kompetitif untuk turnamen MLBB.</p>
+    </div>
+
+    <div class="card">
+      <img src="efef.jpg">
+      <h3>FREE FIRE</h3>
+      <p>Divisi battle royale dengan pemain berbakat.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pemain">
+  <h2 class="judul">Pemain & Pendiri</h2>
+
+  <div class="card-container">
+    <div class="card">
+      <img src="berdiri.jpg" class="foto-tim">
+      <style>
+        .foto-tim{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:15px;
+        }
+      </style>
+      <h3>Pendiri</h3>
+      <p>Founder</p>
+    </div>
+
+    <div class="card">
+      <img src="pemain1.jpg">
+      <h3>Pemain</h3>
+      <p>ALL Tim</p>
+    </div>
+
+    <div class="card">
+      <img src="pemain 2.jpg">
+      <h3>Pemain</h3>
+      <p>Player</p>
+    </div>
+  </div>
+</section>
+
+<section id="prestasi">
+  <h2 class="judul">Prestasi Tim</h2>
+
+  <div class="galeri">
+    <img src="sertif 1.jpg">
+    <img src="sertif 3.png">
+    <img src="sertif 2.png">
+    <img src="sertif 4.jpg">
+    <img src="mole.png">
+    <img src="catur.png">
+    <img src="ffjuara.png">
+    <img src="mpl.jpg">
+    <img src="boleh.jpg">
+    <img src="akmal.jpg">
+    <img src="baret.jpg">
+    <img src="coklat.jpg">
+    <img src="aril.jpg">
+  </div>
+
+  <br><br>
+
+  <h3>🥉 Juara 3 ECS WORLD CUP Season 5</h3>
+  <p>Turnamen eFootball Mobile.</p>
+
+  <br>
+
+  <h3>🥈 Juara 2 ECS Championship ASEAN</h3>
+  <p>Turnamen eFootball Mobile.</p>
+
+  <br><br>
+
+  <h3>🥈 Juara 2 Marcopolo Autentik</h3>
+  <p>Turnamen eFootball Mobile.</p>
+
+  <br><br>
+
+  <h3>🥈 Juara 2 ECS solidariy championsip</h3>
+  <p>Turnamen eFootball Mobile.</p>
+
+  <br><br>
+
+  <h3>🥉 Juara 3 Clasmeet </h3>
+  <p> Turnamen Mobile Legends.</p>
+
+  <br><br>
+
+  <h3>🏆 Juara 1 Clasmeet </h3>
+  <p>Classmeet Catur.</p>
+
+  <br><br>
+
+  <h3>🏆 Juara 1 Battle Of Wars</h3>
+  <p>Turnamen FREE FIRE.</p>
+</section>
+
+<footer>
+  © 2026 DZ ESPORTS | All Rights Reserved
+</footer>
+
+</body>
+</html>
